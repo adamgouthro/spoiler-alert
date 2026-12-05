@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import type { SpoilerAlert } from '../types'
-import { Link } from "react-router/internal/react-server-client"
 import Card from './Card'
 
 
@@ -21,12 +20,17 @@ function Home() {
     return (
         <>        
             {/* <h1>Trails</h1> */}
-            <div className="">
-            {movies.map((movie) => (
-                <div key={movie.id} className="">
-                    <Card id={movie.id} title={movie.title} rating={movie.audienceRating.title} genre={movie.genre.title} imageUrl={movie.imageUrl} />
+            <div className="bg-secondary">
+                <div className="mx-3">
+                    <h2>Movies</h2>
+                    <div className="row g-1">
+                        {movies.map((movie) => (
+                            <div key={movie.id} className="col-lg-4">
+                                <Card id={movie.id} title={movie.title} rating={movie.audienceRating.title} genre={movie.genre.title} imageUrl={movie.imageUrl} />
+                            </div>
+                        ))}    
+                    </div>
                 </div>
-            ))}    
             </div>    
         </>
   )
