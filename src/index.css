@@ -1,0 +1,16 @@
+.bg-primary {
+    background-color: #992008 !important;
+}
+
+.bg-secondary {
+    background-color: #f4f3ef !important;
+}
+
+.logo {
+    width: 5rem;
+    height: auto
+}
+
+.custom-nav-size {
+    height: 10rem;
+}
