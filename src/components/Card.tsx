@@ -12,8 +12,9 @@ function Card({id, title, rating, genre, imageUrl} : CardTypes) {
 
     return (
         <>        
+     {/* goal: make card look good, make body one color */}
             <div key={id} className="bg-white shadow rounded-3 mb-3 card-size"><Link className="text-decoration-none text-dark" to={`/spoileralert/${id}`}>
-                <h4 className="text-center fs-4">{title}</h4>
+                <h5 className="text-center fs-5">{title}</h5>
                 <div className="d-flex justify-content-center">
                     <img src={imageUrl} alt={title} className="w-50 h-50 "/>
                     

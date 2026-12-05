@@ -19,3 +19,11 @@
     height: 15rem;
     width: 10rem;
 }
+
+.movie-gap {
+    gap: 16px;
+}
+
+body {
+    background-color: #f4f3ef;
+}

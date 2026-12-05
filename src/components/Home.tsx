@@ -20,12 +20,12 @@ function Home() {
     return (
         <>        
             {/* <h1>Trails</h1> */}
-            <div className="bg-secondary">
-                <div className="mx-3">
+            <div>
+                <div className="m-3">
                     <h2>Movies</h2>
-                    <div className="row g-1">
+                    <div className="d-flex flex-row movie-gap">
                         {movies.map((movie) => (
-                            <div key={movie.id} className="col-lg-4">
+                            <div key={movie.id} className="">
                                 <Card id={movie.id} title={movie.title} rating={movie.audienceRating.title} genre={movie.genre.title} imageUrl={movie.imageUrl} />
                             </div>
                         ))}    
