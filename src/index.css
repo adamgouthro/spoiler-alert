@@ -27,9 +27,8 @@
 /* https://developer.mozilla.org/en-US/docs/Glossary/Scroll_container */
 .movie-gap {
     gap: 16px;
+    /* CHANGE THIS TYPE OF SCROLL */
     overflow-x: scroll;
-    scrollbar-width: 10rem;
-    scrollbar-color: #992008;
 }
 
 body {
