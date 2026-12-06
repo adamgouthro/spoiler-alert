@@ -24,8 +24,12 @@
     transform: scale(1.05);
 }
 
+/* https://developer.mozilla.org/en-US/docs/Glossary/Scroll_container */
 .movie-gap {
     gap: 16px;
+    overflow-x: scroll;
+    scrollbar-width: 10rem;
+    scrollbar-color: #992008;
 }
 
 body {
