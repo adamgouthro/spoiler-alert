@@ -40,3 +40,29 @@ body {
 .title-size {
     font-size: 17px;
 }
+
+.poster-size {
+    height: 20rem;
+    width: auto;
+}
+
+.director-size {
+    height: 15rem;
+}
+
+.info-width {
+    width: 75vw;
+}
+
+.poster-div {
+    width: 15vw
+}
+
+.rCard-size {
+    width: 15rem;
+    height: 10rem;
+}
+
+.rCard-size:hover {
+    transform: scale(1.05);
+}

@@ -13,11 +13,11 @@ export interface CriticReview {
     id: number
     movieId: number
     description: string
-    rating: Int16Array
+    rating: number
     isPublished: boolean
     createdBy: string
     createdDate: string
-    user: User
+    userSnapshot: User
 }
 
 export interface Director {
@@ -44,5 +44,5 @@ export interface SpoilerAlert {
     genre: Genre
     audienceRating: AudienceRating
     director: Director
-    criticReviews?: CriticReview[]
+    criticReview?: CriticReview[]
 }
