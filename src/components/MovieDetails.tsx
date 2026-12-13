@@ -2,11 +2,13 @@ import { useParams } from "react-router"
 import { useEffect, useState } from "react"
 import type { CriticReview, SpoilerAlert } from '../types'
 import ReviewCard from './ReviewCard'
+import { Link } from "react-router/internal/react-server-client"
 
 function MovieDetails() {
 
     const { id } = useParams()
     const [movie, setMovie] = useState<SpoilerAlert | null>(null)
+
     // const [reviews, setReviews] = useState<CriticReview[] | null>(null)
 
     // MAKE API CALL FOR MOVIE ID HERE
@@ -20,7 +22,6 @@ function MovieDetails() {
 
     function getReviews(reviews: CriticReview[] | undefined) {
 
-
         if (!reviews || reviews.length === 0) {
             return <p>Hmm.. No spoilers yet..</p>
         }
@@ -28,13 +29,38 @@ function MovieDetails() {
         return (
 
             reviews.map((review) => {
-                return <ReviewCard key={review.id} id={review.id} name={review.userSnapshot.name} description={review.description} rating={review.rating}/>
+
+                return (
+                    <ReviewCard key={review.id} id={review.id} name={review.userSnapshot.name} description={review.description} rating={review.rating}/>
+                    
+
+                )
             })
 
         );
     }
 
-    
+    function getAverage(reviews: CriticReview[] | undefined) {
+
+        let average = 0
+        let count = 0
+        let numOf = 0
+
+        if (!reviews || reviews.length === 0) {
+            return 0
+        }
+
+        reviews.map((review) => {
+            count += review.rating
+            numOf++
+        })
+
+        average = count/numOf
+
+        return average
+
+    }
+
 
     if (!movie) 
         return <p>Loading...</p>
@@ -63,7 +89,7 @@ function MovieDetails() {
                             <p>Release Date: {formattedReleaseDate}</p>
 
                             {/* display rating avaerage*/}
-
+                            <p>Average Score: {getAverage(movie.criticReview)}/5</p>
                         </div>
                     </div>
 
@@ -95,6 +121,7 @@ function MovieDetails() {
 
                         </div>
                     </div>
+
                 </div>
             </>
      )

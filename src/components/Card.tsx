@@ -1,4 +1,6 @@
 import { Link } from "react-router/internal/react-server-client"
+import { useEffect, useState } from "react"
+import type { CriticReview, SpoilerAlert } from '../types'
 
 interface CardTypes {
     id: number
@@ -8,9 +10,38 @@ interface CardTypes {
     imageUrl: string
 }
 
-//
 
 function Card({id, title, rating, genre, imageUrl} : CardTypes) {
+
+    const apiUrl = 'https://localhost:7076/api/spoileralert/' + id
+        const [movie, setMovie] = useState<SpoilerAlert | null>(null)
+
+    useEffect(() => {
+        fetch(apiUrl)
+        .then((res) => res.json())
+        .then((data: SpoilerAlert) => setMovie(data))
+    }, [id])
+
+    function getAverage(reviews: CriticReview[] | undefined) {
+
+        let average = 0
+        let count = 0
+        let numOf = 0
+
+        if (!reviews || reviews.length === 0) {
+            return 0
+        }
+
+        reviews.map((review) => {
+            count += review.rating
+            numOf++
+        })
+
+        average = count/numOf
+
+        return average
+
+    }
 
     return (
         <>        
@@ -24,7 +55,7 @@ function Card({id, title, rating, genre, imageUrl} : CardTypes) {
                     
                 </div>
                 <div className="d-flex justify-content-center pt-1 m-3">
-                    <p className="fs-6">{rating} | {genre}</p>
+                    <p className="fs-6">{getAverage(movie?.criticReview)}/5</p>
                 </div>
             </Link></div>    
         </>
