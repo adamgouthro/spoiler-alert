@@ -29,7 +29,20 @@
     gap: 16px;
     /* CHANGE THIS TYPE OF SCROLL */
     /* IT ALSO CUTS OFF THE SCALE OF TRANSITION */
-    overflow-x: scroll;
+    overflow-x: auto;
+}
+
+.movie-gap::-webkit-scrollbar {
+    height: 8px;
+}
+
+.movie-gap::-webkit-scrollbar-thumb {
+    background-color:#cecbc0;
+    border-radius: 4px;
+}
+
+.movie-gap::-webkit-scrollbar-track {
+    background: #f4f3ef;
 }
 
 body {
@@ -59,10 +72,18 @@ body {
 }
 
 .rCard-size {
-    width: 15rem;
-    height: 10rem;
+    width: 20rem;
+    height: 13rem;
+}
+
+.rdiv {
+    height: 7rem;
 }
 
 .rCard-size:hover {
     transform: scale(1.05);
+}
+
+.rtext {
+    font-size: 0.9rem;
 }

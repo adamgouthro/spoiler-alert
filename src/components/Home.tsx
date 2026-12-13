@@ -34,7 +34,7 @@ function Home() {
 
                     {/* MAKE THIS A HORIZONTALLY SCROLLABLE CONTAINER FOR MOVIES */}
 
-                    <div className="d-flex flex-row movie-gap">
+                    <div className="d-flex flex-row movie-gap p-2">
                         {movies.map((movie) => (
                             <div key={movie.id} className="">
                                 <Card id={movie.id} title={movie.title} rating={movie.audienceRating.title} genre={movie.genre.title} imageUrl={movie.imageUrl}></Card>

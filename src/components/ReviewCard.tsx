@@ -23,8 +23,8 @@ function Card({id, name, description, rating} : CardTypes) {
                     <h6>Rating: {rating}/5</h6>
                 </div>    
                 
-                <div className="border rounded border-black p-1">
-                    <p className="fs-6">{description}</p>
+                <div className="border rounded border-black p-1 rdiv">
+                    <p className="rtext">{description}</p>
                 </div>
 
             </div>    
