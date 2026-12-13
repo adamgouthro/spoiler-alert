@@ -17,7 +17,6 @@ function DirectorCard({id, name, imageUrl} : CardTypes) {
                 </div>
                 <div className="d-flex justify-content-center">
                     <img src={imageUrl} alt={name} className="w-50 h-50 "/>
-                    
                 </div>
                 <div className="d-flex justify-content-center pt-1 m-3">
                 </div>

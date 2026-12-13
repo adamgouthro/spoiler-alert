@@ -8,6 +8,8 @@ interface CardTypes {
     imageUrl: string
 }
 
+//
+
 function Card({id, title, rating, genre, imageUrl} : CardTypes) {
 
     return (

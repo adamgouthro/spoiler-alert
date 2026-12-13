@@ -28,6 +28,7 @@
 .movie-gap {
     gap: 16px;
     /* CHANGE THIS TYPE OF SCROLL */
+    /* IT ALSO CUTS OFF THE SCALE OF TRANSITION */
     overflow-x: scroll;
 }
 
