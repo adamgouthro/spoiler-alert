@@ -1,6 +1,6 @@
 import { Link } from "react-router/internal/react-server-client"
 import { useEffect, useState } from "react"
-import type { CriticReview, SpoilerAlert } from '../types'
+import type { SpoilerAlert } from '../types'
 
 interface CardTypes {
     id: number
