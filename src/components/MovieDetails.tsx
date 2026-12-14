@@ -102,23 +102,23 @@ function MovieDetails() {
                     </div>
                     
                     <hr></hr>
-                    {/* display critic reviews */}
                     
                     <div className="mt-4">
 
                         <div className="d-flex align-items-center flex-row gap-4 mb-5">
+                            <Link className="text-decoration-none text-dark" to={`/director/${movie.director.id}`}>
 
                             <div className="poster-div d-flex justify-content-center align-items-center">
                                 <img className="director-size" src={movie.director.imageUrl}></img>
                             </div>
 
+                            </Link>
+
                             <div className="info-width border rounded-3 border-black p-3">
                                 <h3>Director</h3>
                                 <h4 className="text-2xl pb-2">{movie.director.name}</h4>
                                 <p>{movie.director.birthplace}</p>
-                                <p>{movie.director.birthdate}</p>
                             </div>
-
                         </div>
                     </div>
 

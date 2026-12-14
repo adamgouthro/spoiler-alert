@@ -23,7 +23,7 @@ export interface CriticReview {
 export interface Director {
     id: number
     name: string
-    birthdate: string
+    birthday: string
     birthplace: string
     imageUrl: string
     movies: SpoilerAlert[]
