@@ -26,6 +26,7 @@ export interface Director {
     birthdate: string
     birthplace: string
     imageUrl: string
+    movies: SpoilerAlert[]
 }
 
 export interface Genre {

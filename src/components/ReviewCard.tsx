@@ -8,7 +8,7 @@ interface CardTypes {
 }
 
 
-function Card({id, name, description, rating} : CardTypes) {
+function ReviewCard({id, name, description, rating} : CardTypes) {
 
     return (
         <>        
@@ -32,4 +32,4 @@ function Card({id, name, description, rating} : CardTypes) {
   )
 }
 
-export default Card
+export default ReviewCard
