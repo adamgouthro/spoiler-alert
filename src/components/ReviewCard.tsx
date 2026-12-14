@@ -12,7 +12,6 @@ function ReviewCard({id, name, description, rating} : CardTypes) {
 
     return (
         <>        
-     {/* goal: make card look good, make body one color */}
             <div key={id} className="bg-white shadow rounded-3 mb-3 rCard-size p-3">
 
                 <div className="d-flex flex-row justify-content-center align-items-center">

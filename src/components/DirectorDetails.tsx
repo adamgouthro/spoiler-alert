@@ -11,7 +11,6 @@ function DirectorDetails() {
     const { id } = useParams()
     const [director, setDirector] = useState<Director | null>(null)
 
-    // MAKE API CALL FOR MOVIE ID HERE
     const apiUrl = 'https://localhost:7076/api/director/' + id
 
     useEffect(() => {
@@ -76,10 +75,6 @@ function DirectorDetails() {
                     <div className="d-flex align-items-center flex-row gap-4 mb-3 ms-3">
                         {getMovies(director.movies)}
                     </div>
-                    
-                    {/* <hr></hr> */}
-                    {/* display critic reviews */}
-                    
 
                 </div>
             </>

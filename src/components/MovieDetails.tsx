@@ -9,9 +9,6 @@ function MovieDetails() {
     const { id } = useParams()
     const [movie, setMovie] = useState<SpoilerAlert | null>(null)
 
-    // const [reviews, setReviews] = useState<CriticReview[] | null>(null)
-
-    // MAKE API CALL FOR MOVIE ID HERE
     const apiUrl = 'https://localhost:7076/api/spoileralert/' + id
 
     useEffect(() => {

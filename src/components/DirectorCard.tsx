@@ -22,7 +22,6 @@ function DirectorCard({id, name, imageUrl} : CardTypes) {
 
     return (
         <>        
-     {/* goal: make card look good, make body one color */}
             <div key={id} className="bg-white shadow rounded-3 mb-3 card-size"><Link className="text-decoration-none text-dark" to={`/director/${id}`}>
                 <div className="h-25 d-flex justify-content-center align-items-center">
                 <h5 className="text-center title-size p-2 m-0">{name}</h5>

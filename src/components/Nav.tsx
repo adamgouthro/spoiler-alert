@@ -6,7 +6,6 @@ function Nav() {
     return(
 
         <>
-        {/* Maybe make the navbar round and small in the center? */}
             <div className="navbar bg-primary">
                 <Link className="text-decoration-none text-dark" to={`/`}>
                 <div className="col-3">

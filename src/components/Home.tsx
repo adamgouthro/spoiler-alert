@@ -30,7 +30,6 @@ function Home() {
   else
     return (
         <>        
-            {/* <h1>Trails</h1> */}
             <div>
                 <div className="m-3">
                     <h2>Movies</h2>
