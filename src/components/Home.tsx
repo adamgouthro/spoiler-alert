@@ -40,7 +40,7 @@ function Home() {
                     <div className="d-flex flex-row movie-gap p-2 mb-5">
                         {movies.map((movie) => (
                             <div key={movie.id} className="">
-                                <Card id={movie.id} title={movie.title} rating={movie.audienceRating.title} genre={movie.genre.title} imageUrl={movie.imageUrl}></Card>
+                                <Card id={movie.id} title={movie.title} imageUrl={movie.imageUrl}></Card>
                             </div>
                         ))}    
                     </div>

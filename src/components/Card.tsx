@@ -5,13 +5,10 @@ import type { CriticReview, SpoilerAlert } from '../types'
 interface CardTypes {
     id: number
     title: string
-    rating: string
-    genre: string
     imageUrl: string
 }
 
-
-function Card({id, title, rating, genre, imageUrl} : CardTypes) {
+function Card({id, title, imageUrl} : CardTypes) {
 
     const apiUrl = 'https://localhost:7076/api/spoileralert/' + id
         const [movie, setMovie] = useState<SpoilerAlert | null>(null)
@@ -51,7 +48,6 @@ function Card({id, title, rating, genre, imageUrl} : CardTypes) {
                 </div>
                 <div className="d-flex justify-content-center">
                     <img src={imageUrl} alt={title} className="w-50 h-50 "/>
-                    
                 </div>
                 <div className="d-flex justify-content-center pt-1 m-3">
                     <p className="fs-6">{getAverage(movie?.criticReview)}/5</p>

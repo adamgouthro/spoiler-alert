@@ -28,7 +28,7 @@ function DirectorCard({id, name, imageUrl} : CardTypes) {
                 <h5 className="text-center title-size p-2 m-0">{name}</h5>
                 </div>
                 <div className="d-flex justify-content-center">
-                    <img src={imageUrl} alt={name} className="w-50 h-50 "/>
+                    <img src={imageUrl} alt={name} className="w-75"/>
                     
                 </div>
             </Link></div>    
